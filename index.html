@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/music_4u.jpeg">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Music 4U</title>
+</head>
+
+
+<body>
+    <div id="container">
+        <!-- MENU (MOBILE) -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+        <label for="menu-toggle" class="menu-toggle-btn" aria-label="Abrir menu">
+            <span class="material-symbols-outlined">menu</span>
+        </label>
+        <label for="menu-toggle" class="menu-overlay" aria-hidden="true"></label>
+        <!-- MENU LATERAL -->
+        <aside id="menu">
+            <label for="menu-toggle" class="menu-close-btn" aria-label="Fechar menu">
+                <span class="material-symbols-outlined">close</span>
+            </label>
+            <div id="titulo">
+                <img src="imagens/disco.png" alt="disco" width="65" height="65">
+                <p class="first-name">Music</p>
+                <p class="last-name">4U</p>
+            </div>
+            <div class="caixa-busca">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Pesquisar..." />
+            </div>
+            <nav id="abaPrincipal">
+                <a href="#conteudo"><span class="material-symbols-outlined">home</span>INÍCIO</a>
+                <a href="#generos"><span class="material-symbols-outlined">view_cozy</span>GÊNEROS</a>
+                <a href="#destaques"><span class="material-symbols-outlined">star</span>DESTAQUES</a>
+                <a href="curiosidades.html">
+                    <span class="material-symbols-outlined">music_note</span>
+                    CURIOSIDADES
+                </a>
+                <a href="premiacoes.html">
+                    <span class="material-symbols-outlined">trophy</span>
+                    PREMIAÇÕES
+                </a>
+                <a href="#ADS"><span class="material-symbols-outlined">school</span>ADS 2026.1</a>
+            </nav>
+        </aside>
+        <!-- CONTÚDO -->
+        <main id="conteudo">
+            <!-- HOME PAGE -->
+            <section class="home-page">
+                <div class="home-page-texto">
+                    <p class="mini">LADO A • FAIXA 01</p>
+                    <h1>MUSIC <span>4U</span></h1>
+                    <h3>Gire, escute, descubra.</h3>
+                    <p>
+                        Explore artistas, gêneros musicais, curiosidades e
+                        uma enorme coleção musical.
+                    </p>
+                    <div class="botoes">
+                        <a href="#generos">
+                            <button class="btn1">Explorar</button>
+                        </a>
+                    </div>
+                </div>
+                <div class="imagens-home">
+                    <div class="brilho"></div>
+                    <div class="ondas"></div>
+                    <img src="imagens/disco.png" class="disco">
+                    <img src="imagens/cassete.png" class="cassete">
+                    <img src="imagens/amplificador.jpg" class="foto1">
+                    <img src="imagens/volume.jpg" class="foto2">
+                    <span class="nota nota1">♪</span>
+                    <span class="nota nota2">♫</span>
+                    <span class="nota nota3">♬</span>
+                    <div class="linha linha1"></div>
+                    <div class="linha linha2"></div>
+                </div>
+            </section>
+            <!-- GÊNEROS -->
+            <div id="generos">
+                <p class="texto-generos-sub">selecione o lado B</p>
+                <div class="generos-header">
+                    <h1 class="texto-generos">Gêneros para todo mood</h1>
+                </div>
+                <div class="grid-generos">
+                    <a href="#" class="card-genero rock">Rock</a>
+                    <a href="generos.html" class="card-genero pop">Pop</a>
+
+
+                    <a href="#" class="card-genero hiphop">Hip-Hop</a>
+                    <a href="#" class="card-genero eletronica">Eletrônica</a>
+                    <a href="#" class="card-genero sertanejo">Sertanejo</a>
+                    <a href="#" class="card-genero forro">Forró</a>
+                    <a href="#" class="card-genero mpb">MPB</a>
+                    <a href="#" class="card-genero jazz">Jazz</a>
+                    <a href="#" class="card-genero classico">Clássico</a>
+                </div>
+            </div>
+            <!-- DESTAQUES -->
+            <div id="destaques">
+                <h1 class="texto-destaques">Destaques</h1>
+                <p class="texto-destaques-sub">principais artistas</p>
+                <div class="imagens">
+                    <figure>
+                        <img src="imagens/the_beatles.png" alt="the_beatles" width="200" height="200">
+                        <figcaption>The Beatles</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/olivia_rodrigo.png" alt="olivia_rodrigo" width="200" height="200">
+                        <figcaption>Olivia Rodrigo</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/shawn_mendes.jpeg" alt="shawn" width="200" height="200">
+                        <figcaption>Shawn Mendes</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/tarcisio.png" alt="tarcisio" width="200" height="200">
+                        <figcaption>Tarcísio do Acordeon</figcaption>
+                    </figure>
+                </div>
+                <p class="texto-destaques-decada">principais músicas de cada década</p>
+                <div class="discos">
+                    <figure>
+                        <img src="imagens/anos_50.png" alt="anos_50" width="150" height="150">
+                        <figcaption>'50s</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/anos_60.png" alt="anos_60" width="150" height="150">
+                        <figcaption>'60s</figcaption>
+                    </figure>
+                    <a href="anos70.html">
+                        <figure>
+                            <img src="imagens/anos_70.png" alt="anos_70" width="150" height="150">
+                            <figcaption>'70s</figcaption>
+                        </figure>
+                    </a>
+                    <figure>
+                        <img src="imagens/anos_80.png" alt="anos_80" width="150" height="150">
+                        <figcaption>'80s</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/anos_90.png" alt="anos_50" width="150" height="150">
+                        <figcaption>'90s</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/anos_20.png" alt="anos_60" width="150" height="150">
+                        <figcaption>'00s</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/anos_201.png" alt="anos_70" width="150" height="150">
+                        <figcaption>'10s</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/anos_202.png" alt="anos_80" width="150" height="150">
+                        <figcaption>'20s</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <!-- CANTORES -->
+            <div id="ADS">
+                <div class="ADS">
+                    <p class="texto-generos-sub-ads">Cantores/Bandas Favoritos</p>
+                    <div class="generos-header">
+                        <h1 class="texto-generos">ADS 2026.1</h1>
+                    </div>
+                    <div class="grid-generos">
+                        <a href="#" class="card-genero matue">Matuê</a>
+                        <a href="#" class="card-genero joyce">Joyce Alane</a>
+                        <a href="#" class="card-genero bonjovi">Bon Jovi</a>
+                        <a href="#" class="card-genero abba">ABBA</a>
+                        <a href="#" class="card-genero olivia-r">Olivia Rodrigo</a>
+                        <a href="#" class="card-genero setminutoz">7 Minutoz</a>
+                        <a href="#" class="card-genero olivia-d">Olivia Dean</a>
+                        <a href="#" class="card-genero raul">Raul Seixas</a>
+                        <a href="#" class="card-genero calcinha">Calcinha Preta</a>
+                        <a href="#" class="card-genero lanadelrey">Lana Del Rey</a>
+                        <a href="#" class="card-genero skillet">Skillet</a>
+                        <a href="#" class="card-genero charliebrown">Charlie Brown Jr</a>
+                        <a href="#" class="card-genero anirap">Anirap</a>
+                        <a href="artista.html" class="card-genero venere">Venere Vai Venus</a>
+                        <a href="#" class="card-genero sevendust">Sevendust</a>
+                        <a href="#" class="card-genero imaginedragons">Imagine Dragons</a>
+                        <a href="#" class="card-genero projetosola">Projeto Sola</a>
+                        <a href="#" class="card-genero linkinpark">Linkin Park</a>
+                        <a href="#" class="card-genero tylerthecreator">Tyler the Creator</a>
+                        <a href="#" class="card-genero luansantana">Luan Santana</a>
+                        <a href="#" class="card-genero jao">Jão</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- RODAPÉ -->
+        <footer id="rodape">
+            <div class="footer-conteudo">
+                <div class="footer-logo">
+                    <img src="/imagens/music_4u.jpeg" alt="logo" width="40" height="40" class="logo-footer">
+                    <h2>Music4U</h2>
+                </div>
+                <div class="footer-texto">
+                    <div class="footer-coluna">
+                        <p>Music4U &copy; 2026 — Sua experiência musical começa aqui.</p>
+                        <p>Descubra músicas, artistas e álbuns em uma interface moderna.</p>
+                    </div>
+                    <div class="footer-coluna">
+                        <p>Curso: Análise e Desenvolvimento de Sistemas (ADS)</p>
+                        <p>Desenvolvedores: Bernardo Brasileiro Diniz, Denilson Santos Alves, Juan Franscisco de Farias
+                            e Márcia Vitória Abrantes Pinheiro.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.getElementById('menu-toggle');
+            const links = document.querySelectorAll('#abaPrincipal a');
+            links.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    menuToggle.checked = false;
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

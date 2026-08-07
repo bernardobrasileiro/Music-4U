@@ -1,0 +1,327 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;600;900&display=swap");
+
+/* VARIÁVEIS */
+
+:root {
+    --fundo: rgb(44, 44, 44);
+    --vermelho: rgb(255, 0, 21);
+    --branco: rgb(221, 219, 206);
+    --azul: rgb(0, 114, 174);
+    --verde: rgb(59, 151, 127);
+    --preto-card: #1e1e1e;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    background: var(--fundo);
+    color: var(--branco);
+    font-family: "Montserrat", sans-serif;
+}
+
+main {
+    width: min(1200px, 90%);
+    margin: 40px auto;
+}
+
+/* BOTÃO VOLTAR */
+
+.botao-voltar-fixo {
+    position: fixed;
+    top: 40px;
+    left: 40px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--branco);
+    color: var(--fundo);
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.botao-voltar-fixo:hover {
+    background: var(--azul);
+    color: white;
+    transform: translateX(-5px);
+}
+
+/* BANNER */
+
+.banda {
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--verde);
+    background-image:
+        linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1)),
+        url("https://ofuxico.com.br/wp-content/uploads/2024/01/retrato-preto-de-branco-de-adele-posando-estilosa.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* LAYOUT */
+
+.pagina-artista {
+    display: flex;
+    gap: 30px;
+    margin: 30px 0 50px;
+}
+
+.conteudo-principal {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.lateral {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* CARDS */
+
+.card {
+    background: var(--preto-card);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 30px;
+}
+
+/* TÍTULOS */
+
+.card h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-family: "Bebas Neue", sans-serif;
+    color: var(--vermelho);
+    margin: 30px 0 15px;
+    letter-spacing: 2px;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #d9d9d9;
+}
+
+/* LISTA */
+
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card li::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    margin-right: 12px;
+    background: var(--verde);
+}
+
+/* MÚSICAS */
+
+.musica {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: var(--branco);
+    border: 1px solid var(--verde);
+    background-color: var(--fundo);
+    border-radius: 10px;
+    height: 85px;
+}
+
+.musica:hover {
+    transform: scale(1.01);
+}
+
+.musica img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-left: 5px;
+}
+
+.info-musica {
+    display: flex;
+    flex-direction: column;
+}
+
+.nome-musica {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.streams {
+    font-size: 16px;
+    color: #9b9b9b;
+    font-weight: bold;
+}
+
+/* PLAYLIST */
+
+.lateral a {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.lateral a:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+}
+
+/* PREMIAÇÕES */
+
+.premio {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.premio span {
+    background: var(--vermelho);
+    color: white;
+    font-weight: 700;
+    min-width: 70px;
+    padding: 10px;
+    text-align: center;
+}
+
+.premio h4 {
+    color: var(--azul);
+    font-size: 1.2rem;
+}
+
+.premio p {
+    margin: 0;
+    font-size: 0.8rem;
+}
+
+/* RODAPÉ */
+
+#rodape {
+    padding-top: 50px;
+}
+
+.footer-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 40px;
+    background: #232323;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.footer-logo h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2rem;
+}
+
+.footer-texto {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-coluna p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #b3b3b3;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .pagina-artista {
+        flex-direction: column;
+    }
+
+    .botao-voltar-fixo {
+        top: 20px;
+        left: 20px;
+    }
+
+    .banda {
+        height: 250px;
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nome-musica {
+        font-size: 20px;
+    }
+
+    .streams {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nome-musica {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .streams {
+        display: block;
+        font-size: 13px;
+        text-align: center;
+        margin-top: 5px;
+    }
+}

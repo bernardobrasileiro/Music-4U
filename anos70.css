@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;600;900&family=Jura:wght@300;700&display=swap');
+
+
+
+
+:root {
+    --fundo: rgb(44, 44, 44);
+    --vermelho: rgb(255, 0, 21);
+    --branco: rgb(221, 219, 206);
+    --azul: rgb(0, 114, 174);
+    --verde: rgb(59, 151, 127);
+    --preto-card: #1e1e1e;
+    /* paleta extra "anos 70": mostarda, laranja terracota e marrom vinil */
+    --mostarda: rgb(214, 158, 46);
+    --laranja: rgb(216, 96, 40);
+    --marrom: rgb(90, 58, 40);
+}
+
+* { 
+   margin: 0; 
+   padding: 0; 
+   box-sizing: border-box; 
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--branco);
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* BOTÃO DE VOLTAR */
+.botao-voltar-fixo {
+    position: fixed;
+    top: 40px;
+    left: 40px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--branco);
+    color: var(--fundo);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.botao-voltar-fixo:hover {
+    background-color: var(--azul);
+    color: white;
+    transform: translateX(-5px);
+}
+
+
+/* HERO DA DÉCADA (motivo "sunburst" 70's) */
+.hero-decada {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 8% 80px;
+    overflow: hidden;
+    text-align: center;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.08);
+}
+
+.sunburst {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1400px;
+    height: 1400px;
+    transform: translate(-50%, -50%);
+    background: repeating-conic-gradient(
+        var(--marrom) 0deg 9deg,
+        transparent 9deg 18deg
+    );
+    opacity: 0.25;
+    border-radius: 50%;
+    z-index: 0;
+    animation: girarLento 120s linear infinite;
+}
+
+
+@keyframes girarLento {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.hero-conteudo {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 720px;
+}
+
+.disco-hero {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 35px rgba(216, 96, 40, .45));
+    animation: girar 9s linear infinite;
+}
+
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+.subtitulo-estilizado {
+    font-family: 'Jura', sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--laranja);
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.titulo-decada {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 7rem;
+    letter-spacing: 6px;
+    line-height: 1;
+}
+
+.titulo-decada span {
+    color: var(--mostarda);
+}
+
+.divisor-estetico {
+    width: 100px;
+    height: 4px;
+    background-color: var(--laranja);
+    margin: 20px auto;
+}
+
+.texto-hero {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: rgba(221, 219, 206, 0.85);
+}
+
+
+/* LAYOUT CENTRALIZADO */
+.conteiner-decada {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px 20px;
+}
+
+.texto-generos-sub-decada {
+    color: var(--laranja);
+    font-family: "Montserrat", sans-serif;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 3px;
+    padding-bottom: 10px;
+}
+
+.titulo-da-secao {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+
+/* GRADE DE MÚSICAS */
+.grade-de-musicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+.cartao-de-musica {
+    background-color: var(--preto-card);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.cartao-de-musica:hover {
+    transform: translateY(-10px);
+    border-color: var(--laranja);
+}
+
+.capa-da-musica {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.capa-da-musica i {
+    font-size: 4.5rem;
+    color: rgba(255, 255, 255, 0.35);
+    animation: girar 6s linear infinite;
+}
+
+.ano-selo {
+    position: absolute;
+    bottom: 12px;
+    right: 14px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.85);
+    background: rgba(0,0,0,0.25);
+    padding: 2px 12px;
+    border-radius: 20px;
+}
+
+
+/* CORES DAS CAPAS */
+.estilo-vermelho { background-color: var(--vermelho); }
+.estilo-azul { background-color: var(--azul); }
+.estilo-verde { background-color: var(--verde); }
+.estilo-laranja { background-color: var(--laranja); }
+
+.info-musica {
+    padding: 22px;
+    text-align: center;
+}
+
+.info-musica h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.info-musica p {
+    font-size: 0.95rem;
+    color: rgba(221, 219, 206, 0.7);
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.genero-tag {
+    display: inline-block;
+    border: 1px solid var(--laranja);
+    color: var(--branco);
+    padding: 5px 18px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* RODAPÉ */
+#rodape{
+    padding-top: 50px;
+}
+
+.footer-conteudo {
+    background-color: rgba(35, 35, 35, 0.8);
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    text-align: left;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.footer-logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.footer-logo h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.1rem;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.footer-texto {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-coluna p {
+    font-family: 'Open Sans', sans-serif;
+    margin: 8px 0;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #b3b3b3;
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+    .titulo-decada {
+        font-size: 4rem;
+    }
+
+
+    .hero-decada {
+        padding: 100px 6% 60px;
+    }
+
+
+    .botao-voltar-fixo {
+        top: 20px;
+        left: 20px;
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+    }
+
+
+    .conteiner-decada {
+        padding: 40px 16px 10px;
+    }
+}
